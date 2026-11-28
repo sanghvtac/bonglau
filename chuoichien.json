@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (05:55 29/11/2026)",
+    "name": "Chuoi Chien TV (06:25 29/11/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -7,15 +7,10 @@
         {
             "id": "live",
             "name": "🔴 Live",
-            "channels": []
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
             "channels": [
                 {
-                    "id": "ch-f7ab59042f0b",
-                    "name": "⚽ 06:30 29/11 FC Cincinnati VS Nashville SC",
+                    "id": "ch-d446e4db2833",
+                    "name": "⚽ 06:30 29/11 FC Cincinnati VS Nashville SC [Chuối Chao - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -26,20 +21,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-f7ab59042f0b",
+                            "id": "src-d446e4db2833",
                             "contents": [
                                 {
-                                    "id": "ct-f7ab59042f0b",
+                                    "id": "ct-d446e4db2833",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1651122/1651122"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -54,7 +49,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-4378e17b6f58",
                     "name": "⚽ 08:30 29/11 Los Angeles FC VS St. Louis City",
