@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (23:25 01/12/2026)",
+    "name": "Chuoi Chien TV (23:55 01/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -133,16 +133,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-018b4852d5ba",
-                    "name": "⚽ 00:00 02/12 VfB Stuttgart VS Dynamo Dresden",
+                    "id": "ch-bb4a2b3b41b1",
+                    "name": "⚽ 00:00 02/12 VfB Stuttgart VS Dynamo Dresden [Chuối Sấy - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -153,20 +147,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-018b4852d5ba",
+                            "id": "src-bb4a2b3b41b1",
                             "contents": [
                                 {
-                                    "id": "ct-018b4852d5ba",
+                                    "id": "ct-bb4a2b3b41b1",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1648358/1648358"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -181,7 +175,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-a74e480bd0db",
                     "name": "⚽ 01:00 02/12 Pyramids FC VS Future FC",
