@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (00:25 03/12/2026)",
+    "name": "Chuoi Chien TV (00:55 03/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -49,16 +49,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-add63a66f9f0",
-                    "name": "⚽ 01:00 03/12 Real Sociedad VS Real Madrid",
+                    "id": "ch-318ced3d393b",
+                    "name": "⚽ 01:00 03/12 Real Sociedad VS Real Madrid [Chuối Lá - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -69,20 +63,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-add63a66f9f0",
+                            "id": "src-318ced3d393b",
                             "contents": [
                                 {
-                                    "id": "ct-add63a66f9f0",
+                                    "id": "ct-318ced3d393b",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1570561/1570561"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -97,7 +91,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-2472e809f199",
                     "name": "⚽ 02:30 03/12 Chelsea VS Crystal Palace",
