@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (04:25 04/12/2026)",
+    "name": "Chuoi Chien TV (04:55 04/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -7,10 +7,15 @@
         {
             "id": "live",
             "name": "🔴 Live",
+            "channels": []
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
             "channels": [
                 {
-                    "id": "ch-9c461a2e1dce",
-                    "name": "⚽ 03:00 04/12 Tottenham VS Fulham [Chuối Nhỏ - FHD1]",
+                    "id": "ch-51270dff0d64",
+                    "name": "⚽ 03:00 04/12 Tottenham VS Fulham",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -21,20 +26,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-9c461a2e1dce",
+                            "id": "src-51270dff0d64",
                             "contents": [
                                 {
-                                    "id": "ct-9c461a2e1dce",
+                                    "id": "ct-51270dff0d64",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
+                                                    "url": "",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live.chuoichien.tv/"
+                                                            "value": "https://live20.chuoichientv.com/live/1557496/1557496"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -51,8 +56,8 @@
                     ]
                 },
                 {
-                    "id": "ch-b5127df94034",
-                    "name": "⚽ 03:00 04/12 Juventus VS Sassuolo [Trốc Tru - FHD1]",
+                    "id": "ch-0725fe7ccf11",
+                    "name": "⚽ 03:00 04/12 Juventus VS Sassuolo",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -63,20 +68,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-b5127df94034",
+                            "id": "src-0725fe7ccf11",
                             "contents": [
                                 {
-                                    "id": "ct-b5127df94034",
+                                    "id": "ct-0725fe7ccf11",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8",
+                                                    "url": "",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live.chuoichien.tv/"
+                                                            "value": "https://live20.chuoichientv.com/live/1638134/1638134"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -92,54 +97,6 @@
                         }
                     ]
                 },
-                {
-                    "id": "ch-d5082aa23f17",
-                    "name": "⚽ 03:00 04/12 Amorebieta VS Osasuna [Chuối Già - FHD1]",
-                    "type": "single",
-                    "display": "thumbnail-only",
-                    "image": {
-                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1651658.png",
-                        "display": "contain",
-                        "padding": 1,
-                        "background_color": "#ececec"
-                    },
-                    "sources": [
-                        {
-                            "id": "src-d5082aa23f17",
-                            "contents": [
-                                {
-                                    "id": "ct-d5082aa23f17",
-                                    "streams": [
-                                        {
-                                            "stream_links": [
-                                                {
-                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
-                                                    "type": "hls",
-                                                    "request_headers": [
-                                                        {
-                                                            "key": "Referer",
-                                                            "value": "https://live.chuoichien.tv/"
-                                                        },
-                                                        {
-                                                            "key": "User-Agent",
-                                                            "value": "Mozilla/5.0"
-                                                        }
-                                                    ]
-                                                }
-                                            ]
-                                        }
-                                    ]
-                                }
-                            ]
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
                 {
                     "id": "ch-24893a5598b9",
                     "name": "⚽ 06:00 04/12 Liverpool Montevideo VS CA Penarol",
@@ -839,6 +796,48 @@
                                                         {
                                                             "key": "Referer",
                                                             "value": "https://live20.chuoichientv.com/live/1650310/1650310"
+                                                        },
+                                                        {
+                                                            "key": "User-Agent",
+                                                            "value": "Mozilla/5.0"
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "ch-a5d6e59e9283",
+                    "name": "⚽ 23:30 04/12 Makhachkala VS Krylia Sovetov",
+                    "type": "single",
+                    "display": "thumbnail-only",
+                    "image": {
+                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1561461.png",
+                        "display": "contain",
+                        "padding": 1,
+                        "background_color": "#ececec"
+                    },
+                    "sources": [
+                        {
+                            "id": "src-a5d6e59e9283",
+                            "contents": [
+                                {
+                                    "id": "ct-a5d6e59e9283",
+                                    "streams": [
+                                        {
+                                            "stream_links": [
+                                                {
+                                                    "url": "",
+                                                    "type": "hls",
+                                                    "request_headers": [
+                                                        {
+                                                            "key": "Referer",
+                                                            "value": "https://live20.chuoichientv.com/live/1561461/1561461"
                                                         },
                                                         {
                                                             "key": "User-Agent",
