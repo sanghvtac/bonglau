@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (09:25 04/12/2026)",
+    "name": "Chuoi Chien TV (09:55 04/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -49,16 +49,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-bd523c9747a3",
-                    "name": "⚽ 10:00 04/12 Monterrey VS Guadalajara Chivas",
+                    "id": "ch-b07862bf0c1b",
+                    "name": "⚽ 10:00 04/12 Monterrey VS Guadalajara Chivas [Chuối Tây - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -69,20 +63,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-bd523c9747a3",
+                            "id": "src-b07862bf0c1b",
                             "contents": [
                                 {
-                                    "id": "ct-bd523c9747a3",
+                                    "id": "ct-b07862bf0c1b",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/993117/993117"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -97,7 +91,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-a960b134a7a8",
                     "name": "⚽ 14:00 04/12 Hà Nội VS Tây Ninh",
