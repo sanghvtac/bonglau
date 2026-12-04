@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (13:25 04/12/2026)",
+    "name": "Chuoi Chien TV (13:55 04/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -49,16 +49,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-a960b134a7a8",
-                    "name": "⚽ 14:00 04/12 Hà Nội VS Tây Ninh",
+                    "id": "ch-d416d0f15e42",
+                    "name": "⚽ 14:00 04/12 Hà Nội VS Tây Ninh [Chuối Lửa - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -69,20 +63,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-a960b134a7a8",
+                            "id": "src-d416d0f15e42",
                             "contents": [
                                 {
-                                    "id": "ct-a960b134a7a8",
+                                    "id": "ct-d416d0f15e42",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/993657/993657"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -97,7 +91,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-4d5aae9b243d",
                     "name": "⚽ 15:30 04/12 Bali United VS PSM Makassar",
