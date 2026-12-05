@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (05:55 06/12/2026)",
+    "name": "Chuoi Chien TV (06:25 06/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -7,15 +7,10 @@
         {
             "id": "live",
             "name": "🔴 Live",
-            "channels": []
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
             "channels": [
                 {
-                    "id": "ch-d4442a0180c5",
-                    "name": "⚽ 06:30 06/12 Jamaica W VS Canada W",
+                    "id": "ch-1a26e3e99ecf",
+                    "name": "⚽ 06:30 06/12 Jamaica W VS Canada W [Trốc Tru - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -26,20 +21,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-d4442a0180c5",
+                            "id": "src-1a26e3e99ecf",
                             "contents": [
                                 {
-                                    "id": "ct-d4442a0180c5",
+                                    "id": "ct-1a26e3e99ecf",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1653816/1653816"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -54,7 +49,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-21454401293f",
                     "name": "⚽ 07:30 06/12 New England Revolution VS Columbus Crew",
