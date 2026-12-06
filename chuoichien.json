@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (02:25 07/12/2026)",
+    "name": "Chuoi Chien TV (02:55 07/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -8,48 +8,6 @@
             "id": "live",
             "name": "🔴 Live",
             "channels": [
-                {
-                    "id": "ch-750c1eb71b30",
-                    "name": "⚽ 00:30 07/12 Getafe VS Valencia [Chuối Sấy - FHD1]",
-                    "type": "single",
-                    "display": "thumbnail-only",
-                    "image": {
-                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1570477.png",
-                        "display": "contain",
-                        "padding": 1,
-                        "background_color": "#ececec"
-                    },
-                    "sources": [
-                        {
-                            "id": "src-750c1eb71b30",
-                            "contents": [
-                                {
-                                    "id": "ct-750c1eb71b30",
-                                    "streams": [
-                                        {
-                                            "stream_links": [
-                                                {
-                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8",
-                                                    "type": "hls",
-                                                    "request_headers": [
-                                                        {
-                                                            "key": "Referer",
-                                                            "value": "https://live.chuoichien.tv/"
-                                                        },
-                                                        {
-                                                            "key": "User-Agent",
-                                                            "value": "Mozilla/5.0"
-                                                        }
-                                                    ]
-                                                }
-                                            ]
-                                        }
-                                    ]
-                                }
-                            ]
-                        }
-                    ]
-                },
                 {
                     "id": "ch-6869c2371dd8",
                     "name": "⚽ 02:45 07/12 AC Milan VS Parma [Chuối Nhỏ - FHD1]",
@@ -133,16 +91,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-0cfcf1f6a4ee",
-                    "name": "⚽ 03:00 07/12 Atletico Madrid VS Real Betis",
+                    "id": "ch-90bebee9cdaf",
+                    "name": "⚽ 03:00 07/12 Atletico Madrid VS Real Betis [Trốc Tru - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -153,20 +105,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-0cfcf1f6a4ee",
+                            "id": "src-90bebee9cdaf",
                             "contents": [
                                 {
-                                    "id": "ct-0cfcf1f6a4ee",
+                                    "id": "ct-90bebee9cdaf",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1570475/1570475"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -181,24 +133,30 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
-                    "id": "ch-2e577f1c05f7",
-                    "name": "⚽ 04:00 07/12 Rosario Central VS Boca Juniors",
+                    "id": "ch-e1f4b73262f2",
+                    "name": "⚽ 05:00 07/12 River Plate VS Independiente",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
-                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1653411.png",
+                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1653410.png",
                         "display": "contain",
                         "padding": 1,
                         "background_color": "#ececec"
                     },
                     "sources": [
                         {
-                            "id": "src-2e577f1c05f7",
+                            "id": "src-e1f4b73262f2",
                             "contents": [
                                 {
-                                    "id": "ct-2e577f1c05f7",
+                                    "id": "ct-e1f4b73262f2",
                                     "streams": [
                                         {
                                             "stream_links": [
@@ -208,7 +166,7 @@
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1653411/1653411"
+                                                            "value": "https://live20.chuoichientv.com/live/1653410/1653410"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -226,7 +184,7 @@
                 },
                 {
                     "id": "ch-3094d8d1543e",
-                    "name": "⚽ 04:00 07/12 Once Caldas VS Santa Fe",
+                    "name": "⚽ 06:30 07/12 Once Caldas VS Santa Fe",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -267,22 +225,22 @@
                     ]
                 },
                 {
-                    "id": "ch-e1f4b73262f2",
-                    "name": "⚽ 05:00 07/12 River Plate VS Independiente",
+                    "id": "ch-2e577f1c05f7",
+                    "name": "⚽ 08:00 07/12 Rosario Central VS Boca Juniors",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
-                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1653410.png",
+                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1653411.png",
                         "display": "contain",
                         "padding": 1,
                         "background_color": "#ececec"
                     },
                     "sources": [
                         {
-                            "id": "src-e1f4b73262f2",
+                            "id": "src-2e577f1c05f7",
                             "contents": [
                                 {
-                                    "id": "ct-e1f4b73262f2",
+                                    "id": "ct-2e577f1c05f7",
                                     "streams": [
                                         {
                                             "stream_links": [
@@ -292,7 +250,7 @@
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1653410/1653410"
+                                                            "value": "https://live20.chuoichientv.com/live/1653411/1653411"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -839,6 +797,48 @@
                                                         {
                                                             "key": "Referer",
                                                             "value": "https://live20.chuoichientv.com/live/1550219/1550219"
+                                                        },
+                                                        {
+                                                            "key": "User-Agent",
+                                                            "value": "Mozilla/5.0"
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "ch-b9d5969547fc",
+                    "name": "⚽ 03:00 08/12 Sevilla VS Malaga",
+                    "type": "single",
+                    "display": "thumbnail-only",
+                    "image": {
+                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1570481.png",
+                        "display": "contain",
+                        "padding": 1,
+                        "background_color": "#ececec"
+                    },
+                    "sources": [
+                        {
+                            "id": "src-b9d5969547fc",
+                            "contents": [
+                                {
+                                    "id": "ct-b9d5969547fc",
+                                    "streams": [
+                                        {
+                                            "stream_links": [
+                                                {
+                                                    "url": "",
+                                                    "type": "hls",
+                                                    "request_headers": [
+                                                        {
+                                                            "key": "Referer",
+                                                            "value": "https://live20.chuoichientv.com/live/1570481/1570481"
                                                         },
                                                         {
                                                             "key": "User-Agent",
