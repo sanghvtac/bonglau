@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (04:25 10/12/2026)",
+    "name": "Chuoi Chien TV (04:55 10/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -8,48 +8,6 @@
             "id": "live",
             "name": "🔴 Live",
             "channels": [
-                {
-                    "id": "ch-bfa3e036b5bc",
-                    "name": "⚽ 03:00 10/12 Arsenal VS Real Madrid [Chuối Già - FHD1]",
-                    "type": "single",
-                    "display": "thumbnail-only",
-                    "image": {
-                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1635610.png",
-                        "display": "contain",
-                        "padding": 1,
-                        "background_color": "#ececec"
-                    },
-                    "sources": [
-                        {
-                            "id": "src-bfa3e036b5bc",
-                            "contents": [
-                                {
-                                    "id": "ct-bfa3e036b5bc",
-                                    "streams": [
-                                        {
-                                            "stream_links": [
-                                                {
-                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
-                                                    "type": "hls",
-                                                    "request_headers": [
-                                                        {
-                                                            "key": "Referer",
-                                                            "value": "https://live.chuoichien.tv/"
-                                                        },
-                                                        {
-                                                            "key": "User-Agent",
-                                                            "value": "Mozilla/5.0"
-                                                        }
-                                                    ]
-                                                }
-                                            ]
-                                        }
-                                    ]
-                                }
-                            ]
-                        }
-                    ]
-                },
                 {
                     "id": "ch-1f11237a01f6",
                     "name": "⚽ 03:00 10/12 Borussia Dortmund VS Inter [Trốc Tru - FHD1]",
@@ -91,10 +49,58 @@
                             ]
                         }
                     ]
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
+                {
+                    "id": "ch-597b32266af4",
+                    "name": "⚽ 03:00 10/12 Arsenal VS Real Madrid",
+                    "type": "single",
+                    "display": "thumbnail-only",
+                    "image": {
+                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1635610.png",
+                        "display": "contain",
+                        "padding": 1,
+                        "background_color": "#ececec"
+                    },
+                    "sources": [
+                        {
+                            "id": "src-597b32266af4",
+                            "contents": [
+                                {
+                                    "id": "ct-597b32266af4",
+                                    "streams": [
+                                        {
+                                            "stream_links": [
+                                                {
+                                                    "url": "",
+                                                    "type": "hls",
+                                                    "request_headers": [
+                                                        {
+                                                            "key": "Referer",
+                                                            "value": "https://live20.chuoichientv.com/live/1635610/1635610"
+                                                        },
+                                                        {
+                                                            "key": "User-Agent",
+                                                            "value": "Mozilla/5.0"
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
                 },
                 {
-                    "id": "ch-9aaf4cbb6aa0",
-                    "name": "⚽ 03:00 10/12 Liverpool VS FC Porto [Chuối Lửa - FHD1]",
+                    "id": "ch-42bc7d99f6e5",
+                    "name": "⚽ 03:00 10/12 Liverpool VS FC Porto",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -105,20 +111,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-9aaf4cbb6aa0",
+                            "id": "src-42bc7d99f6e5",
                             "contents": [
                                 {
-                                    "id": "ct-9aaf4cbb6aa0",
+                                    "id": "ct-42bc7d99f6e5",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8",
+                                                    "url": "",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live.chuoichien.tv/"
+                                                            "value": "https://live20.chuoichientv.com/live/1635687/1635687"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -135,8 +141,8 @@
                     ]
                 },
                 {
-                    "id": "ch-71876e9c170a",
-                    "name": "⚽ 03:00 10/12 PSV Eindhoven VS Atletico Madrid [Chuối Chao - FHD1]",
+                    "id": "ch-e2219de75411",
+                    "name": "⚽ 03:00 10/12 PSV Eindhoven VS Atletico Madrid",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -147,20 +153,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-71876e9c170a",
+                            "id": "src-e2219de75411",
                             "contents": [
                                 {
-                                    "id": "ct-71876e9c170a",
+                                    "id": "ct-e2219de75411",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8",
+                                                    "url": "",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live.chuoichien.tv/"
+                                                            "value": "https://live20.chuoichientv.com/live/1635706/1635706"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -175,13 +181,7 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
                     "id": "ch-26eabcc7172a",
                     "name": "⚽ 06:00 10/12 Peru VS Panama",
