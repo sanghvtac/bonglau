@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (15:55 10/12/2026)",
+    "name": "Chuoi Chien TV (16:25 10/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -49,16 +49,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-e130f0241be3",
-                    "name": "⚽ 16:30 10/12 Công An Nhân Dân VS Ninh Binh",
+                    "id": "ch-0f300e7fc250",
+                    "name": "⚽ 16:30 10/12 Công An Nhân Dân VS Ninh Binh [Chuối Tây - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -69,20 +63,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-e130f0241be3",
+                            "id": "src-0f300e7fc250",
                             "contents": [
                                 {
-                                    "id": "ct-e130f0241be3",
+                                    "id": "ct-0f300e7fc250",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/999912/999912"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -97,7 +91,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-67a7e12863d8",
                     "name": "⚽ 18:30 10/12 Lion City Sailors FC VS Persib Bandung",
