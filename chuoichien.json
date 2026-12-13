@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (12:25 13/12/2026)",
+    "name": "Chuoi Chien TV (12:55 13/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -7,15 +7,10 @@
         {
             "id": "live",
             "name": "🔴 Live",
-            "channels": []
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
             "channels": [
                 {
-                    "id": "ch-ef13eb88f808",
-                    "name": "⚽ 13:00 13/12 Central Coast Mariners W VS Brisbane Roar FC W",
+                    "id": "ch-65669e9bbd98",
+                    "name": "⚽ 13:00 13/12 Central Coast Mariners W VS Brisbane Roar FC W [Chuối Sấy - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -26,20 +21,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-ef13eb88f808",
+                            "id": "src-65669e9bbd98",
                             "contents": [
                                 {
-                                    "id": "ct-ef13eb88f808",
+                                    "id": "ct-65669e9bbd98",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1632136/1632136"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -54,7 +49,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-a3840c09a53c",
                     "name": "⚽ 15:00 13/12 Western Sydney Wanderers VS Wellington Phoenix",
