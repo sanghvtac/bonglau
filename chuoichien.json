@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (07:25 15/12/2026)",
+    "name": "Chuoi Chien TV (07:55 15/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -7,15 +7,10 @@
         {
             "id": "live",
             "name": "🔴 Live",
-            "channels": []
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
             "channels": [
                 {
-                    "id": "ch-7f7681e158ff",
-                    "name": "⚽ 08:00 15/12 América W VS Pumas UNAM W",
+                    "id": "ch-9ebf9aeb5f82",
+                    "name": "⚽ 08:00 15/12 América W VS Pumas UNAM W [Chuối Kem - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -26,20 +21,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-7f7681e158ff",
+                            "id": "src-9ebf9aeb5f82",
                             "contents": [
                                 {
-                                    "id": "ct-7f7681e158ff",
+                                    "id": "ct-9ebf9aeb5f82",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1655319/1655319"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -56,6 +51,11 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": []
         }
     ]
 }
