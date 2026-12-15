@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (14:25 15/12/2026)",
+    "name": "Chuoi Chien TV (14:55 15/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -7,15 +7,10 @@
         {
             "id": "live",
             "name": "🔴 Live",
-            "channels": []
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
             "channels": [
                 {
-                    "id": "ch-ec3020f549a3",
-                    "name": "⚽ 15:00 15/12 Udon Banjan United VS Phitsanulok",
+                    "id": "ch-67d82b89dc28",
+                    "name": "⚽ 15:00 15/12 Udon Banjan United VS Phitsanulok [Chuối Chao - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -26,20 +21,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-ec3020f549a3",
+                            "id": "src-67d82b89dc28",
                             "contents": [
                                 {
-                                    "id": "ct-ec3020f549a3",
+                                    "id": "ct-67d82b89dc28",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1648233/1648233"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -54,7 +49,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-c3224353c237",
                     "name": "⚽ 15:30 15/12 Adelaide United VS Brisbane Roar",
