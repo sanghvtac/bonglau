@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (21:25 15/12/2026)",
+    "name": "Chuoi Chien TV (21:55 15/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -7,57 +7,10 @@
         {
             "id": "live",
             "name": "🔴 Live",
-            "channels": []
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
             "channels": [
                 {
-                    "id": "ch-c225d901fa17",
-                    "name": "⚽ 19:30 15/12 Damac VS Al-Raed",
-                    "type": "single",
-                    "display": "thumbnail-only",
-                    "image": {
-                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1604096.png",
-                        "display": "contain",
-                        "padding": 1,
-                        "background_color": "#ececec"
-                    },
-                    "sources": [
-                        {
-                            "id": "src-c225d901fa17",
-                            "contents": [
-                                {
-                                    "id": "ct-c225d901fa17",
-                                    "streams": [
-                                        {
-                                            "stream_links": [
-                                                {
-                                                    "url": "",
-                                                    "type": "hls",
-                                                    "request_headers": [
-                                                        {
-                                                            "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1604096/1604096"
-                                                        },
-                                                        {
-                                                            "key": "User-Agent",
-                                                            "value": "Mozilla/5.0"
-                                                        }
-                                                    ]
-                                                }
-                                            ]
-                                        }
-                                    ]
-                                }
-                            ]
-                        }
-                    ]
-                },
-                {
-                    "id": "ch-5bb88a4e535f",
-                    "name": "⚽ 21:50 15/12 Al-Hazm VS Al-Qadisiyah FC",
+                    "id": "ch-916891cc4101",
+                    "name": "⚽ 21:50 15/12 Al-Hazm VS Al-Qadisiyah FC [Chuối Lá - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -68,20 +21,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-5bb88a4e535f",
+                            "id": "src-916891cc4101",
                             "contents": [
                                 {
-                                    "id": "ct-5bb88a4e535f",
+                                    "id": "ct-916891cc4101",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1603110/1603110"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -98,8 +51,8 @@
                     ]
                 },
                 {
-                    "id": "ch-2accaab6aa6b",
-                    "name": "⚽ 22:00 15/12 El Gouna FC VS Abu Qair Semad",
+                    "id": "ch-9d6eed15ca84",
+                    "name": "⚽ 22:00 15/12 El Gouna FC VS Abu Qair Semad [Chuối Kem - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -110,20 +63,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-2accaab6aa6b",
+                            "id": "src-9d6eed15ca84",
                             "contents": [
                                 {
-                                    "id": "ct-2accaab6aa6b",
+                                    "id": "ct-9d6eed15ca84",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1612303/1612303"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -138,7 +91,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-ceeba4fc825c",
                     "name": "⚽ 00:30 16/12 Al-Ahli Jeddah VS Al-Ettifaq",
@@ -838,6 +797,48 @@
                                                         {
                                                             "key": "Referer",
                                                             "value": "https://live20.chuoichientv.com/live/1654367/1654367"
+                                                        },
+                                                        {
+                                                            "key": "User-Agent",
+                                                            "value": "Mozilla/5.0"
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "ch-d1ce41e7b165",
+                    "name": "⚽ 01:00 17/12 Reddis VS Real Sociedad",
+                    "type": "single",
+                    "display": "thumbnail-only",
+                    "image": {
+                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1654368.png",
+                        "display": "contain",
+                        "padding": 1,
+                        "background_color": "#ececec"
+                    },
+                    "sources": [
+                        {
+                            "id": "src-d1ce41e7b165",
+                            "contents": [
+                                {
+                                    "id": "ct-d1ce41e7b165",
+                                    "streams": [
+                                        {
+                                            "stream_links": [
+                                                {
+                                                    "url": "",
+                                                    "type": "hls",
+                                                    "request_headers": [
+                                                        {
+                                                            "key": "Referer",
+                                                            "value": "https://live20.chuoichientv.com/live/1654368/1654368"
                                                         },
                                                         {
                                                             "key": "User-Agent",
