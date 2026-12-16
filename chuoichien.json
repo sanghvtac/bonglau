@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (22:25 16/12/2026)",
+    "name": "Chuoi Chien TV (22:55 16/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -91,16 +91,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-77888b0797b8",
-                    "name": "⚽ 23:00 16/12 Paris Saint Germain VS Mamelodi Sundowns",
+                    "id": "ch-f036575c1806",
+                    "name": "⚽ 23:00 16/12 Paris Saint Germain VS Mamelodi Sundowns [Chuối Kem - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -111,20 +105,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-77888b0797b8",
+                            "id": "src-f036575c1806",
                             "contents": [
                                 {
-                                    "id": "ct-77888b0797b8",
+                                    "id": "ct-f036575c1806",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1657014/1657014"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -141,8 +135,8 @@
                     ]
                 },
                 {
-                    "id": "ch-ae1a7bf1e4aa",
-                    "name": "⚽ 00:30 17/12 Al-Fayha VS Al-Nassr",
+                    "id": "ch-a2d18ed299b2",
+                    "name": "⚽ 23:00 16/12 Al-Fayha VS Al-Nassr [Chuối Lá - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -153,20 +147,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-ae1a7bf1e4aa",
+                            "id": "src-a2d18ed299b2",
                             "contents": [
                                 {
-                                    "id": "ct-ae1a7bf1e4aa",
+                                    "id": "ct-a2d18ed299b2",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1603109/1603109"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -181,7 +175,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-5efdaefaa43b",
                     "name": "⚽ 01:00 17/12 Girona VS Alaves",
