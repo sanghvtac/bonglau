@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (04:25 20/12/2026)",
+    "name": "Chuoi Chien TV (04:55 20/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -8,48 +8,6 @@
             "id": "live",
             "name": "🔴 Live",
             "channels": [
-                {
-                    "id": "ch-48388e788841",
-                    "name": "⚽ 02:45 20/12 AS Roma VS Juventus [Trốc Tru - FHD1]",
-                    "type": "single",
-                    "display": "thumbnail-only",
-                    "image": {
-                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1550238.png",
-                        "display": "contain",
-                        "padding": 1,
-                        "background_color": "#ececec"
-                    },
-                    "sources": [
-                        {
-                            "id": "src-48388e788841",
-                            "contents": [
-                                {
-                                    "id": "ct-48388e788841",
-                                    "streams": [
-                                        {
-                                            "stream_links": [
-                                                {
-                                                    "url": "https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8",
-                                                    "type": "hls",
-                                                    "request_headers": [
-                                                        {
-                                                            "key": "Referer",
-                                                            "value": "https://live.chuoichien.tv/"
-                                                        },
-                                                        {
-                                                            "key": "User-Agent",
-                                                            "value": "Mozilla/5.0"
-                                                        }
-                                                    ]
-                                                }
-                                            ]
-                                        }
-                                    ]
-                                }
-                            ]
-                        }
-                    ]
-                },
                 {
                     "id": "ch-fc4ae5d3e74b",
                     "name": "⚽ 03:00 20/12 Barcelona VS Real Sociedad [Chuối Chao - FHD1]",
@@ -91,10 +49,16 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
-                    "id": "ch-b797b4cafe2d",
-                    "name": "⚽ 03:00 20/12 Saint-Pierre Milizac VS Paris Saint Germain [Chuối Lá - FHD1]",
+                    "id": "ch-c53bb97e2723",
+                    "name": "⚽ 03:00 20/12 Saint-Pierre Milizac VS Paris Saint Germain",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -105,20 +69,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-b797b4cafe2d",
+                            "id": "src-c53bb97e2723",
                             "contents": [
                                 {
-                                    "id": "ct-b797b4cafe2d",
+                                    "id": "ct-c53bb97e2723",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
+                                                    "url": "",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live.chuoichien.tv/"
+                                                            "value": "https://live20.chuoichientv.com/live/1653661/1653661"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -133,13 +97,7 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
                     "id": "ch-575f2deadd0d",
                     "name": "⚽ 06:00 20/12 Once Caldas VS America de Cali",
@@ -839,6 +797,48 @@
                                                         {
                                                             "key": "Referer",
                                                             "value": "https://live20.chuoichientv.com/live/1557517/1557517"
+                                                        },
+                                                        {
+                                                            "key": "User-Agent",
+                                                            "value": "Mozilla/5.0"
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "ch-a45fdaafc93d",
+                    "name": "⚽ 01:30 21/12 FC Schalke 04 VS Borussia Mönchengladbach",
+                    "type": "single",
+                    "display": "thumbnail-only",
+                    "image": {
+                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1575263.png",
+                        "display": "contain",
+                        "padding": 1,
+                        "background_color": "#ececec"
+                    },
+                    "sources": [
+                        {
+                            "id": "src-a45fdaafc93d",
+                            "contents": [
+                                {
+                                    "id": "ct-a45fdaafc93d",
+                                    "streams": [
+                                        {
+                                            "stream_links": [
+                                                {
+                                                    "url": "",
+                                                    "type": "hls",
+                                                    "request_headers": [
+                                                        {
+                                                            "key": "Referer",
+                                                            "value": "https://live20.chuoichientv.com/live/1575263/1575263"
                                                         },
                                                         {
                                                             "key": "User-Agent",
