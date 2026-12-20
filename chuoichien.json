@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (11:25 20/12/2026)",
+    "name": "Chuoi Chien TV (11:55 20/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -7,15 +7,10 @@
         {
             "id": "live",
             "name": "🔴 Live",
-            "channels": []
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
             "channels": [
                 {
-                    "id": "ch-839cfb6411f0",
-                    "name": "⚽ 12:05 20/12 Okayama Seagulls W VS Osaka Marvelous W",
+                    "id": "ch-f23e864c1b31",
+                    "name": "⚽ 12:05 20/12 Okayama Seagulls W VS Osaka Marvelous W [Chuối Lửa - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -26,20 +21,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-839cfb6411f0",
+                            "id": "src-f23e864c1b31",
                             "contents": [
                                 {
-                                    "id": "ct-839cfb6411f0",
+                                    "id": "ct-f23e864c1b31",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/997354/997354"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -54,7 +49,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-9e64caf5e8b7",
                     "name": "⚽ 13:00 20/12 Sydney FC W VS Central Coast Mariners W",
