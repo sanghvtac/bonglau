@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (20:55 20/12/2026)",
+    "name": "Chuoi Chien TV (21:25 20/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -175,16 +175,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-3af837472096",
-                    "name": "⚽ 21:30 20/12 SC Freiburg VS VfB Stuttgart",
+                    "id": "ch-fd4dbd387896",
+                    "name": "⚽ 21:30 20/12 SC Freiburg VS VfB Stuttgart [Chuối Lửa - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -195,20 +189,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-3af837472096",
+                            "id": "src-fd4dbd387896",
                             "contents": [
                                 {
-                                    "id": "ct-3af837472096",
+                                    "id": "ct-fd4dbd387896",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1575260/1575260"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -223,7 +217,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-3874f5c8b35e",
                     "name": "⚽ 22:15 20/12 Celta Vigo VS Atletico Madrid",
