@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (20:25 21/12/2026)",
+    "name": "Chuoi Chien TV (20:55 21/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -49,16 +49,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-5305000210e9",
-                    "name": "⚽ 21:00 21/12 Mumbai City VS Inter Kashi",
+                    "id": "ch-1d91d53027cd",
+                    "name": "⚽ 21:00 21/12 Mumbai City VS Inter Kashi [Chuối Lá - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -69,20 +63,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-5305000210e9",
+                            "id": "src-1d91d53027cd",
                             "contents": [
                                 {
-                                    "id": "ct-5305000210e9",
+                                    "id": "ct-1d91d53027cd",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1642226/1642226"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -97,7 +91,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-b16d2f4ab696",
                     "name": "⚽ 21:45 21/12 Al Riyadh VS Al-Hilal Saudi FC",
