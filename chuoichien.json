@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (22:25 21/12/2026)",
+    "name": "Chuoi Chien TV (22:56 21/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -8,48 +8,6 @@
             "id": "live",
             "name": "🔴 Live",
             "channels": [
-                {
-                    "id": "ch-1d91d53027cd",
-                    "name": "⚽ 21:00 21/12 Mumbai City VS Inter Kashi [Chuối Lá - FHD1]",
-                    "type": "single",
-                    "display": "thumbnail-only",
-                    "image": {
-                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1642226.png",
-                        "display": "contain",
-                        "padding": 1,
-                        "background_color": "#ececec"
-                    },
-                    "sources": [
-                        {
-                            "id": "src-1d91d53027cd",
-                            "contents": [
-                                {
-                                    "id": "ct-1d91d53027cd",
-                                    "streams": [
-                                        {
-                                            "stream_links": [
-                                                {
-                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
-                                                    "type": "hls",
-                                                    "request_headers": [
-                                                        {
-                                                            "key": "Referer",
-                                                            "value": "https://live.chuoichien.tv/"
-                                                        },
-                                                        {
-                                                            "key": "User-Agent",
-                                                            "value": "Mozilla/5.0"
-                                                        }
-                                                    ]
-                                                }
-                                            ]
-                                        }
-                                    ]
-                                }
-                            ]
-                        }
-                    ]
-                },
                 {
                     "id": "ch-49ae524c245e",
                     "name": "⚽ 21:45 21/12 Al Riyadh VS Al-Hilal Saudi FC [Trốc Tru - FHD1]",
@@ -91,34 +49,40 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
-                    "id": "ch-d3bdb16f7277",
-                    "name": "⚽ 22:30 21/12 Lusail City VS Al-Gharafa [Chuối Sấy - FHD1]",
+                    "id": "ch-5305000210e9",
+                    "name": "⚽ 21:00 21/12 Mumbai City VS Inter Kashi",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
-                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1639154.png",
+                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1642226.png",
                         "display": "contain",
                         "padding": 1,
                         "background_color": "#ececec"
                     },
                     "sources": [
                         {
-                            "id": "src-d3bdb16f7277",
+                            "id": "src-5305000210e9",
                             "contents": [
                                 {
-                                    "id": "ct-d3bdb16f7277",
+                                    "id": "ct-5305000210e9",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8",
+                                                    "url": "",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live.chuoichien.tv/"
+                                                            "value": "https://live20.chuoichientv.com/live/1642226/1642226"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -133,13 +97,7 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
                     "id": "ch-373e524df1e6",
                     "name": "⚽ 00:00 22/12 Trabzonspor VS Kocaelispor",
