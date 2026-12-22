@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (18:25 22/12/2026)",
+    "name": "Chuoi Chien TV (18:55 22/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -8,48 +8,6 @@
             "id": "live",
             "name": "🔴 Live",
             "channels": [
-                {
-                    "id": "ch-1c5c522fcfd2",
-                    "name": "⚽ 17:00 22/12 Hoang Anh Gia Lai VS Hồng Lĩnh Hà Tĩnh [Chuối Tây - FHD1]",
-                    "type": "single",
-                    "display": "thumbnail-only",
-                    "image": {
-                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1633975.png",
-                        "display": "contain",
-                        "padding": 1,
-                        "background_color": "#ececec"
-                    },
-                    "sources": [
-                        {
-                            "id": "src-1c5c522fcfd2",
-                            "contents": [
-                                {
-                                    "id": "ct-1c5c522fcfd2",
-                                    "streams": [
-                                        {
-                                            "stream_links": [
-                                                {
-                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
-                                                    "type": "hls",
-                                                    "request_headers": [
-                                                        {
-                                                            "key": "Referer",
-                                                            "value": "https://live.chuoichien.tv/"
-                                                        },
-                                                        {
-                                                            "key": "User-Agent",
-                                                            "value": "Mozilla/5.0"
-                                                        }
-                                                    ]
-                                                }
-                                            ]
-                                        }
-                                    ]
-                                }
-                            ]
-                        }
-                    ]
-                },
                 {
                     "id": "ch-f346fd4c0888",
                     "name": "⚽ 18:00 22/12 Ninh Bình FC VS Viettel [Chuối Già - FHD1]",
@@ -91,16 +49,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-c9c2f2b28200",
-                    "name": "⚽ 19:00 22/12 Persebaya Surabaya VS Persik Kediri",
+                    "id": "ch-c9ce1fc1d1a9",
+                    "name": "⚽ 19:00 22/12 Persebaya Surabaya VS Persik Kediri [Chuối Chao - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -111,10 +63,58 @@
                     },
                     "sources": [
                         {
-                            "id": "src-c9c2f2b28200",
+                            "id": "src-c9ce1fc1d1a9",
                             "contents": [
                                 {
-                                    "id": "ct-c9c2f2b28200",
+                                    "id": "ct-c9ce1fc1d1a9",
+                                    "streams": [
+                                        {
+                                            "stream_links": [
+                                                {
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8",
+                                                    "type": "hls",
+                                                    "request_headers": [
+                                                        {
+                                                            "key": "Referer",
+                                                            "value": "https://live.chuoichien.tv/"
+                                                        },
+                                                        {
+                                                            "key": "User-Agent",
+                                                            "value": "Mozilla/5.0"
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
+                {
+                    "id": "ch-e4325bd1aae8",
+                    "name": "⚽ 17:00 22/12 Hoang Anh Gia Lai VS Hồng Lĩnh Hà Tĩnh",
+                    "type": "single",
+                    "display": "thumbnail-only",
+                    "image": {
+                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1633975.png",
+                        "display": "contain",
+                        "padding": 1,
+                        "background_color": "#ececec"
+                    },
+                    "sources": [
+                        {
+                            "id": "src-e4325bd1aae8",
+                            "contents": [
+                                {
+                                    "id": "ct-e4325bd1aae8",
                                     "streams": [
                                         {
                                             "stream_links": [
@@ -124,7 +124,7 @@
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1622893/1622893"
+                                                            "value": "https://live20.chuoichientv.com/live/1633975/1633975"
                                                         },
                                                         {
                                                             "key": "User-Agent",
