@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (00:25 24/12/2026)",
+    "name": "Chuoi Chien TV (00:55 24/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -91,16 +91,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-c6c015e0a84e",
-                    "name": "⚽ 01:00 24/12 Olympiakos Piraeus VS AEK Athens FC",
+                    "id": "ch-d8a6ae68792e",
+                    "name": "⚽ 01:00 24/12 Olympiakos Piraeus VS AEK Athens FC [Chuối Kem - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -111,20 +105,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-c6c015e0a84e",
+                            "id": "src-d8a6ae68792e",
                             "contents": [
                                 {
-                                    "id": "ct-c6c015e0a84e",
+                                    "id": "ct-d8a6ae68792e",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1593376/1593376"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -139,7 +133,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-fe3de2905570",
                     "name": "⚽ 03:15 24/12 Tondela VS Benfica B",
