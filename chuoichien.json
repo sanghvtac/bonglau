@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (00:25 25/12/2026)",
+    "name": "Chuoi Chien TV (00:55 25/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -8,48 +8,6 @@
             "id": "live",
             "name": "🔴 Live",
             "channels": [
-                {
-                    "id": "ch-0a1fef028a3e",
-                    "name": "⚽ 22:35 24/12 Sharjah FC VS Al Ain [Chuối Tây - FHD1]",
-                    "type": "single",
-                    "display": "thumbnail-only",
-                    "image": {
-                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1643089.png",
-                        "display": "contain",
-                        "padding": 1,
-                        "background_color": "#ececec"
-                    },
-                    "sources": [
-                        {
-                            "id": "src-0a1fef028a3e",
-                            "contents": [
-                                {
-                                    "id": "ct-0a1fef028a3e",
-                                    "streams": [
-                                        {
-                                            "stream_links": [
-                                                {
-                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
-                                                    "type": "hls",
-                                                    "request_headers": [
-                                                        {
-                                                            "key": "Referer",
-                                                            "value": "https://live.chuoichien.tv/"
-                                                        },
-                                                        {
-                                                            "key": "User-Agent",
-                                                            "value": "Mozilla/5.0"
-                                                        }
-                                                    ]
-                                                }
-                                            ]
-                                        }
-                                    ]
-                                }
-                            ]
-                        }
-                    ]
-                },
                 {
                     "id": "ch-37e2cc30a7c2",
                     "name": "⚽ 23:00 24/12 Trabzonspor VS Sebat Gençlikspor [Chuối Chao - FHD1]",
@@ -133,16 +91,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-c53f2792e72c",
-                    "name": "⚽ 01:00 25/12 Ceramica Cleopatra VS Al Ahly",
+                    "id": "ch-c645340df578",
+                    "name": "⚽ 01:00 25/12 Ceramica Cleopatra VS Al Ahly [Chuối Già - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -153,20 +105,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-c53f2792e72c",
+                            "id": "src-c645340df578",
                             "contents": [
                                 {
-                                    "id": "ct-c53f2792e72c",
+                                    "id": "ct-c645340df578",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1612317/1612317"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -183,8 +135,8 @@
                     ]
                 },
                 {
-                    "id": "ch-1d2b9acd59fb",
-                    "name": "⚽ 01:00 25/12 Petrojet VS Future FC",
+                    "id": "ch-fac1d0c48cf9",
+                    "name": "⚽ 01:00 25/12 Petrojet VS Future FC [Chuối Sấy - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -195,20 +147,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-1d2b9acd59fb",
+                            "id": "src-fac1d0c48cf9",
                             "contents": [
                                 {
-                                    "id": "ct-1d2b9acd59fb",
+                                    "id": "ct-fac1d0c48cf9",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1612318/1612318"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -223,7 +175,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-b177fc52fc21",
                     "name": "⚽ 14:00 25/12 Wofoo Tai Po VS Eastern",
