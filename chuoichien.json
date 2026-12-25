@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (21:25 25/12/2026)",
+    "name": "Chuoi Chien TV (21:56 25/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -7,15 +7,10 @@
         {
             "id": "live",
             "name": "🔴 Live",
-            "channels": []
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
             "channels": [
                 {
-                    "id": "ch-12c688f5e380",
-                    "name": "⚽ 22:00 25/12 Al Ittifaq Maqaba VS A'Ali",
+                    "id": "ch-ae548abe0af6",
+                    "name": "⚽ 22:00 25/12 Al Ittifaq Maqaba VS A'Ali [Chuối Nhỏ - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -26,20 +21,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-12c688f5e380",
+                            "id": "src-ae548abe0af6",
                             "contents": [
                                 {
-                                    "id": "ct-12c688f5e380",
+                                    "id": "ct-ae548abe0af6",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1651273/1651273"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -56,8 +51,8 @@
                     ]
                 },
                 {
-                    "id": "ch-cdd8fd0c9f21",
-                    "name": "⚽ 22:00 25/12 Manama VS Al Najma",
+                    "id": "ch-16ccc8cc5dc4",
+                    "name": "⚽ 22:00 25/12 Manama VS Al Najma [Chuối Chao - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -68,20 +63,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-cdd8fd0c9f21",
+                            "id": "src-16ccc8cc5dc4",
                             "contents": [
                                 {
-                                    "id": "ct-cdd8fd0c9f21",
+                                    "id": "ct-16ccc8cc5dc4",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1651274/1651274"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -96,7 +91,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-81680d014dc1",
                     "name": "⚽ 22:35 25/12 Shabab Al Ahli Dubai VS Al Wahda FC",
