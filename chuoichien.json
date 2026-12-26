@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (11:55 26/12/2026)",
+    "name": "Chuoi Chien TV (12:25 26/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -49,16 +49,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-719d1c30aad1",
-                    "name": "⚽ 12:05 27/12 Astemo Rivale Ibaraki W VS Okayama Seagulls W",
+                    "id": "ch-6194ec71910c",
+                    "name": "⚽ 12:05 27/12 Astemo Rivale Ibaraki W VS Okayama Seagulls W [Chuối Lửa - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -69,10 +63,58 @@
                     },
                     "sources": [
                         {
-                            "id": "src-719d1c30aad1",
+                            "id": "src-6194ec71910c",
                             "contents": [
                                 {
-                                    "id": "ct-719d1c30aad1",
+                                    "id": "ct-6194ec71910c",
+                                    "streams": [
+                                        {
+                                            "stream_links": [
+                                                {
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8",
+                                                    "type": "hls",
+                                                    "request_headers": [
+                                                        {
+                                                            "key": "Referer",
+                                                            "value": "https://live.chuoichien.tv/"
+                                                        },
+                                                        {
+                                                            "key": "User-Agent",
+                                                            "value": "Mozilla/5.0"
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
+                {
+                    "id": "ch-820186302c6d",
+                    "name": "⚽ 15:30 26/12 Malut United VS Dewa United",
+                    "type": "single",
+                    "display": "thumbnail-only",
+                    "image": {
+                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1622899.png",
+                        "display": "contain",
+                        "padding": 1,
+                        "background_color": "#ececec"
+                    },
+                    "sources": [
+                        {
+                            "id": "src-820186302c6d",
+                            "contents": [
+                                {
+                                    "id": "ct-820186302c6d",
                                     "streams": [
                                         {
                                             "stream_links": [
@@ -82,7 +124,49 @@
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/993615/993615"
+                                                            "value": "https://live20.chuoichientv.com/live/1622899/1622899"
+                                                        },
+                                                        {
+                                                            "key": "User-Agent",
+                                                            "value": "Mozilla/5.0"
+                                                        }
+                                                    ]
+                                                }
+                                            ]
+                                        }
+                                    ]
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "ch-9ef24b4b5a1d",
+                    "name": "⚽ 15:40 26/12 Western Sydney Wanderers VS Newcastle Jets",
+                    "type": "single",
+                    "display": "thumbnail-only",
+                    "image": {
+                        "url": "https://raw.githubusercontent.com/sanghvtac/bonglau/refs/heads/main/thumbs/1593726.png",
+                        "display": "contain",
+                        "padding": 1,
+                        "background_color": "#ececec"
+                    },
+                    "sources": [
+                        {
+                            "id": "src-9ef24b4b5a1d",
+                            "contents": [
+                                {
+                                    "id": "ct-9ef24b4b5a1d",
+                                    "streams": [
+                                        {
+                                            "stream_links": [
+                                                {
+                                                    "url": "",
+                                                    "type": "hls",
+                                                    "request_headers": [
+                                                        {
+                                                            "key": "Referer",
+                                                            "value": "https://live20.chuoichientv.com/live/1593726/1593726"
                                                         },
                                                         {
                                                             "key": "User-Agent",
