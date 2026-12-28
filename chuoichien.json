@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (20:55 28/12/2026)",
+    "name": "Chuoi Chien TV (21:26 28/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -7,10 +7,15 @@
         {
             "id": "live",
             "name": "🔴 Live",
+            "channels": []
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
             "channels": [
                 {
-                    "id": "ch-41fa7b60c9f0",
-                    "name": "⚽ 19:30 28/12 Al Jandal VS Al-Ula [Chuối Tây - FHD1]",
+                    "id": "ch-b5dc5e6fb5da",
+                    "name": "⚽ 19:30 28/12 Al Jandal VS Al-Ula",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -21,20 +26,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-41fa7b60c9f0",
+                            "id": "src-b5dc5e6fb5da",
                             "contents": [
                                 {
-                                    "id": "ct-41fa7b60c9f0",
+                                    "id": "ct-b5dc5e6fb5da",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
+                                                    "url": "",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live.chuoichien.tv/"
+                                                            "value": "https://live20.chuoichientv.com/live/1604108/1604108"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -49,13 +54,7 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
                     "id": "ch-642540144a82",
                     "name": "⚽ 21:50 28/12 Al Anwar VS Al-Raed",
