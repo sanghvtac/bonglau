@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (22:25 29/12/2026)",
+    "name": "Chuoi Chien TV (22:55 29/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -133,16 +133,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-042c0fc7ff72",
-                    "name": "⚽ 23:00 29/12 Al Wihdat VS Al Jazeera",
+                    "id": "ch-c7579d71c867",
+                    "name": "⚽ 23:00 29/12 Al Wihdat VS Al Jazeera [Chuối Chao - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -153,20 +147,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-042c0fc7ff72",
+                            "id": "src-c7579d71c867",
                             "contents": [
                                 {
-                                    "id": "ct-042c0fc7ff72",
+                                    "id": "ct-c7579d71c867",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1649648/1649648"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -181,7 +175,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-08b761d1d436",
                     "name": "⚽ 01:00 30/12 Wrexham VS Blackburn",
