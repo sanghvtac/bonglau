@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (05:25 01/01/2027)",
+    "name": "Chuoi Chien TV (05:55 01/01/2027)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -49,16 +49,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-54d4b414def2",
-                    "name": "⚽ 06:00 01/01 Sacramento Kings VS Brooklyn Nets",
+                    "id": "ch-dec0aaa16ca2",
+                    "name": "⚽ 06:00 01/01 Sacramento Kings VS Brooklyn Nets [Chuối Lửa - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -69,20 +63,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-54d4b414def2",
+                            "id": "src-dec0aaa16ca2",
                             "contents": [
                                 {
-                                    "id": "ct-54d4b414def2",
+                                    "id": "ct-dec0aaa16ca2",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/994253/994253"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -97,7 +91,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-be00194a9ef7",
                     "name": "⚽ 08:00 01/01 New Orleans Pelicans VS Los Angeles Lakers",
