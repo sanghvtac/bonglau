@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (14:25 31/12/2026)",
+    "name": "Chuoi Chien TV (14:55 31/12/2026)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -7,15 +7,10 @@
         {
             "id": "live",
             "name": "🔴 Live",
-            "channels": []
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
             "channels": [
                 {
-                    "id": "ch-c4a196d2eb7a",
-                    "name": "⚽ 15:00 31/12 Central Coast Mariners VS Melbourne City",
+                    "id": "ch-b36598212b74",
+                    "name": "⚽ 15:00 31/12 Central Coast Mariners VS Melbourne City [Chuối Tây - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -26,20 +21,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-c4a196d2eb7a",
+                            "id": "src-b36598212b74",
                             "contents": [
                                 {
-                                    "id": "ct-c4a196d2eb7a",
+                                    "id": "ct-b36598212b74",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1593732/1593732"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -54,7 +49,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-24f07d57be14",
                     "name": "⚽ 18:15 31/12 Al Karkh VS Zakho",
