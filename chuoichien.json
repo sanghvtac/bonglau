@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (20:26 01/01/2027)",
+    "name": "Chuoi Chien TV (20:55 01/01/2027)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -91,16 +91,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-76ff14768b5d",
-                    "name": "⚽ 21:00 01/01 Al Neom VS Al-Ahli Jeddah",
+                    "id": "ch-a0cd1fd7f962",
+                    "name": "⚽ 21:00 01/01 Al Neom VS Al-Ahli Jeddah [Chuối Lá - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -111,20 +105,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-76ff14768b5d",
+                            "id": "src-a0cd1fd7f962",
                             "contents": [
                                 {
-                                    "id": "ct-76ff14768b5d",
+                                    "id": "ct-a0cd1fd7f962",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1603124/1603124"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -139,7 +133,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-a6a3075234fc",
                     "name": "⚽ 22:00 01/01 Wrexham VS Bolton",
