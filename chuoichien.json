@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (01:55 02/01/2027)",
+    "name": "Chuoi Chien TV (02:25 02/01/2027)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -7,10 +7,15 @@
         {
             "id": "live",
             "name": "🔴 Live",
+            "channels": []
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
             "channels": [
                 {
-                    "id": "ch-aebcfaafe461",
-                    "name": "⚽ 00:30 02/01 Burnley VS Sheffield Utd [Chuối Nhỏ - FHD1]",
+                    "id": "ch-bb3d2ec5cf74",
+                    "name": "⚽ 00:30 02/01 Burnley VS Sheffield Utd",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -21,20 +26,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-aebcfaafe461",
+                            "id": "src-bb3d2ec5cf74",
                             "contents": [
                                 {
-                                    "id": "ct-aebcfaafe461",
+                                    "id": "ct-bb3d2ec5cf74",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8",
+                                                    "url": "",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live.chuoichien.tv/"
+                                                            "value": "https://live20.chuoichientv.com/live/1563373/1563373"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -49,13 +54,7 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
                     "id": "ch-8d2f2509b352",
                     "name": "⚽ 03:00 02/01 Leeds VS Everton",
