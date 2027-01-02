@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (07:55 02/01/2027)",
+    "name": "Chuoi Chien TV (08:25 02/01/2027)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -91,16 +91,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-eb030f4a5efc",
-                    "name": "⚽ 08:30 02/01 Houston Rockets VS Dallas Mavericks",
+                    "id": "ch-8e4cc0088fdc",
+                    "name": "⚽ 08:30 02/01 Houston Rockets VS Dallas Mavericks [Chuối Minh - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -111,20 +105,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-eb030f4a5efc",
+                            "id": "src-8e4cc0088fdc",
                             "contents": [
                                 {
-                                    "id": "ct-eb030f4a5efc",
+                                    "id": "ct-8e4cc0088fdc",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoiminhhd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/996344/996344"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -139,7 +133,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-b2d6581a633d",
                     "name": "⚽ 09:30 02/01 Utah Jazz VS Boston Celtics",
