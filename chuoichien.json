@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (13:25 02/01/2027)",
+    "name": "Chuoi Chien TV (13:55 02/01/2027)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -49,16 +49,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-8ae9c16a7003",
-                    "name": "⚽ 14:00 02/01 Western Sydney Wanderers W VS Adelaide United W",
+                    "id": "ch-0d5b5f6a2150",
+                    "name": "⚽ 14:00 02/01 Western Sydney Wanderers W VS Adelaide United W [Chuối Lá - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -69,20 +63,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-8ae9c16a7003",
+                            "id": "src-0d5b5f6a2150",
                             "contents": [
                                 {
-                                    "id": "ct-8ae9c16a7003",
+                                    "id": "ct-0d5b5f6a2150",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/1632151/1632151"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -97,7 +91,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-4b474167bab7",
                     "name": "⚽ 15:40 02/01 Sydney VS Brisbane Roar",
