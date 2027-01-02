@@ -1,5 +1,5 @@
 {
-    "name": "Chuoi Chien TV (06:55 02/01/2027)",
+    "name": "Chuoi Chien TV (07:25 02/01/2027)",
     "image": {
         "url": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa_WU7q-J42BJcIQWyyTv1ESYVbZkT4_xb6g&s"
     },
@@ -49,16 +49,10 @@
                             ]
                         }
                     ]
-                }
-            ]
-        },
-        {
-            "id": "upcoming",
-            "name": "🗓 Sắp diễn ra",
-            "channels": [
+                },
                 {
-                    "id": "ch-cf8c65c4430a",
-                    "name": "⚽ 07:30 02/01 Detroit Pistons VS Orlando Magic",
+                    "id": "ch-3e0788b9fdc7",
+                    "name": "⚽ 07:30 02/01 Detroit Pistons VS Orlando Magic [Chuối Lửa - FHD1]",
                     "type": "single",
                     "display": "thumbnail-only",
                     "image": {
@@ -69,20 +63,20 @@
                     },
                     "sources": [
                         {
-                            "id": "src-cf8c65c4430a",
+                            "id": "src-3e0788b9fdc7",
                             "contents": [
                                 {
-                                    "id": "ct-cf8c65c4430a",
+                                    "id": "ct-3e0788b9fdc7",
                                     "streams": [
                                         {
                                             "stream_links": [
                                                 {
-                                                    "url": "",
+                                                    "url": "https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8",
                                                     "type": "hls",
                                                     "request_headers": [
                                                         {
                                                             "key": "Referer",
-                                                            "value": "https://live20.chuoichientv.com/live/999090/999090"
+                                                            "value": "https://live.chuoichien.tv/"
                                                         },
                                                         {
                                                             "key": "User-Agent",
@@ -97,7 +91,13 @@
                             ]
                         }
                     ]
-                },
+                }
+            ]
+        },
+        {
+            "id": "upcoming",
+            "name": "🗓 Sắp diễn ra",
+            "channels": [
                 {
                     "id": "ch-eb030f4a5efc",
                     "name": "⚽ 08:30 02/01 Houston Rockets VS Dallas Mavericks",
